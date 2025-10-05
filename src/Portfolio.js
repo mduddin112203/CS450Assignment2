@@ -7,7 +7,7 @@ class Portfolio extends Component {
     this.state = {
       projects: [
         {
-          project_image: "/images/Eco.png",
+          project_image: process.env.PUBLIC_URL + "/images/Eco.png",
           title: "EcoPantry",
           description: "Reduce food waste with grocery tracking, meal planning, and AI recipe tips.",
           technologies: ["React", "Tailwind CSS", "Spring Boot", "MySQL", "OpenAI Vision"],
@@ -15,7 +15,7 @@ class Portfolio extends Component {
           code: "https://github.com/naa23/EcoPantry/tree/main",
         },
         {
-          project_image: "/images/Cafe.png",
+          project_image: process.env.PUBLIC_URL + "/images/Cafe.png",
           title: "Cafe Column",
           description: "Dynamic cafe review web app with real-time submissions and live updates.",
           technologies: ["HTML", "CSS", "JavaScript", "Node.js", "MongoDB"],

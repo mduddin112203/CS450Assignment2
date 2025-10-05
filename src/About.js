@@ -16,7 +16,7 @@ class About extends Component {
             {this.state.photoError ? (
               'Your Photo'
             ) : (
-              <img src="/images/aboutme.jpeg" alt="Md Shams Uddin" onError={() => this.setState({ photoError: true })} />
+              <img src={process.env.PUBLIC_URL + '/images/aboutme.jpeg'} alt="Md Shams Uddin" onError={() => this.setState({ photoError: true })} />
             )}
           </div>
           <div className="about-content">
