@@ -1,4 +1,4 @@
-# CS450 Assignment 2 — Personal Profile
+# CS450 Assignment 2 — Personal Portfolio
 
 A simple React app for the class assignment featuring About, Portfolio, Resume, and Contact sections.
 
@@ -12,10 +12,4 @@ npm ci
 npm start
 ```
 
-## Deploy (already configured)
 
-```bash
-npm run deploy
-```
-
-This publishes the production build to the `gh-pages` branch for GitHub Pages.
